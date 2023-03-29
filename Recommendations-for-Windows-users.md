@@ -1,1 +1,1 @@
-Install WSL ([instructions here](https://learn.microsoft.com/en-us/windows/wsl/install)). WSL is a lightweight Linux VM which is available on new Windows PCs.
+Install WSL ([instructions here](https://learn.microsoft.com/en-us/windows/wsl/install)). WSL is a lightweight Linux VM which is available on new Windows PCs. WSL is [interoperable with VS Code](https://code.visualstudio.com/docs/remote/wsl).
