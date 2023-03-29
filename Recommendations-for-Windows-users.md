@@ -1,1 +1,1 @@
-a
+Install WSL ([instructions here](https://learn.microsoft.com/en-us/windows/wsl/install)). WSL is a lightweight Linux VM which is available on new Windows PCs.
